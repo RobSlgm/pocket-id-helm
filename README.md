@@ -4,6 +4,14 @@
 
 ![Version: 2.19.3](https://img.shields.io/badge/Version-2.19.3-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square) ![AppVersion: v2.19.3](https://img.shields.io/badge/AppVersion-v2.19.3-informational?style=flat-square) 
 
+> [!WARNING]
+> **Deprecation Notice**: This Helm chart supports Pocket ID v2 only. Do not use it for the newly released v3. Pocket ID v3 provides its own official Helm chart, and this chart is being deprecated.
+> 
+> **Migration**:
+> The migration path depends on your storage backend:
+> - PostgreSQL backend only (no file backend in use): You can uninstall this chart and replace it with the official v3 Helm chart. Please read the upgrade instructions carefully and make sure to keep your existing encryption key.
+> - Any other backend combination: You will need to perform a data migration first. See the official Pocket ID documentation for details.
+
 ### Requirements
 
 A postgresql database is required but **not** installed by this helm chart. Install and configure with your prefered toolset (e.g. CloudnativePg)
